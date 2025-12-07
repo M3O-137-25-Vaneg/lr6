@@ -1,0 +1,14 @@
+Total valid purchases: 26
+Total errors: 5
+Total spent: 149.89
+Spent by category:
+food: 44.50
+transport: 33.40
+other: 12.99
+home: 19.30
+entertainment: 28.20
+health: 11.50
+Top 3 expensive purchases:
+Cinema ticket: 19.00
+Taxi ride: 15.40
+Metro card: 12.00
